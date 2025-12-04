@@ -1,5 +1,5 @@
 {
-    "name": "@vendure/mcp-server",
+    "name": "@iflow-mcp/vendure-ecommerce-mcp",
     "version": "1.0.4-alpha",
     "description": "The official Vendure MCP server",
     "publishConfig": {
@@ -20,7 +20,7 @@
     "bugs": {
         "url": "https://github.com/vendure-ecommerce/mcp/issues"
     },
-    "private": false,
+    
     "license": "MIT",
     "type": "module",
     "main": "dist/server.js",
@@ -37,7 +37,7 @@
         "docker:build": "docker build -t vendure-mcp ."
     },
     "bin": {
-        "vendure-mcp": "dist/server.js"
+        "vendure-ecommerce-mcp": "dist/server.js"
     },
     "files": [
         "dist/**/*",
